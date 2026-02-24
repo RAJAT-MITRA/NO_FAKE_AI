@@ -3,5 +3,9 @@ venv/
 node_modules/
 __pycache__/
 .env
-fakenews.db
 *.pyc
+# Ignore the database file
+fakenews.db
+# Best practice: ignore all sqlite databases
+*.db
+*.sqlite3
